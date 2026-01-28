@@ -1,0 +1,17 @@
+{
+  "name": "bsc-honeypot-detector",
+  "version": "1.0.0",
+  "description": "BSC链貔貅检测工具 - 自动识别honeypot代币",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "check": "node index.js"
+  },
+  "keywords": ["bsc", "honeypot", "crypto", "scam-detector", "token-safety"],
+  "author": "Kimolty",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ethers": "^6.9.0"
+  }
+}
